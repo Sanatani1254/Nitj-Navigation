@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function admin() {
+      return request.auth != null && request.auth.token.admin == true
+        && get(/databases/$(database)/documents/administrators/$(request.auth.uid)).data.enabled == true;
+    }
+    match /config/current {
+      allow get: if true;
+    }
+    match /releases/{release}/{kind}/{id} {
+      allow read: if kind in ['professors','departments','buildings','floors','rooms','nodes','edges','checkpoints','instructions']
+        && release == get(/databases/$(database)/documents/config/current).data.releaseId;
+    }
+    match /drafts/{draft}/{kind}/{id} {
+      allow read, write: if admin() && kind in ['professors','departments','buildings','floors','rooms','nodes','edges','checkpoints','instructions'];
+    }
+  }
+}
