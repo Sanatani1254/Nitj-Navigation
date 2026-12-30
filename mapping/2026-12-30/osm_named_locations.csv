@@ -1,0 +1,12 @@
+id,name,category,latitude,longitude,coordinateType,status,source,notes
+way/1246290750,BH-5,hostel,31.3984493,75.5321037,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/way/1246290750,"Verify identity, entrance and access; not valid as a routing endpoint."
+way/361668639,BH1,hostel,31.3973605,75.5329678,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/way/361668639,"Verify identity, entrance and access; not valid as a routing endpoint."
+relation/5383978,BH2,hostel,31.3980502,75.5324363,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/relation/5383978,"Verify identity, entrance and access; not valid as a routing endpoint."
+relation/5383974,BH3,hostel,31.3983797,75.5335342,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/relation/5383974,"Verify identity, entrance and access; not valid as a routing endpoint."
+relation/5383990,BH4,hostel,31.39898,75.5330333,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/relation/5383990,"Verify identity, entrance and access; not valid as a routing endpoint."
+relation/5383985,BH6,hostel,31.3987642,75.5360797,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/relation/5383985,"Verify identity, entrance and access; not valid as a routing endpoint."
+relation/5383988,BH7,hostel,31.3992694,75.5368417,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/relation/5383988,"Verify identity, entrance and access; not valid as a routing endpoint."
+way/361668590,Central Seminar Hall,campus_building,31.396196,75.5343265,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/way/361668590,"Verify identity, entrance and access; not valid as a routing endpoint."
+way/361668576,MBH E,hostel,31.4001966,75.5353277,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/way/361668576,"Verify identity, entrance and access; not valid as a routing endpoint."
+way/1555178465,Science Block,campus_building,31.3972506,75.5345937,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/way/1555178465,"Verify identity, entrance and access; not valid as a routing endpoint."
+way/361668615,Snakkers,campus_building,31.3966832,75.5340942,footprint_centroid_not_entrance,osm_geometry_only,https://www.openstreetmap.org/way/361668615,"Verify identity, entrance and access; not valid as a routing endpoint."

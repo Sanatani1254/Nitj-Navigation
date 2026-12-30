@@ -9,7 +9,7 @@ try {
     const p = await browser.newPage({ viewport: { width, height } });
     p.setDefaultTimeout(3500);
     p.on("pageerror", console.error);
-    const base = process.env.BASE_URL || "http://localhost:5173/";
+    const base = (process.env.BASE_URL || "http://localhost:5173/") + "?demo=1";
     await p.goto(base);
     await p.waitForSelector(".pin");
     await p.waitForTimeout(650);
@@ -33,9 +33,9 @@ try {
     await click("I’m at Central corridor");
     await click("Confirm arrival");
     await click("Done");
-    await p.goto(base + "?to=p0");
+    await p.goto(base + "&to=p0");
     await p.waitForSelector(".detail");
-    await p.goto(base + "?code=CS-101");
+    await p.goto(base + "&code=CS-101");
     await click("Confirm checkpoint");
     assert.match(await p.locator("aside").innerText(), /Mehta/);
     await click("Scan QR");

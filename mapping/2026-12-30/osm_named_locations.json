@@ -1,0 +1,123 @@
+[
+  {
+    "id": "way/1246290750",
+    "name": "BH-5",
+    "category": "hostel",
+    "latitude": 31.3984493,
+    "longitude": 75.5321037,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/way/1246290750",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "way/361668639",
+    "name": "BH1",
+    "category": "hostel",
+    "latitude": 31.3973605,
+    "longitude": 75.5329678,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/way/361668639",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "relation/5383978",
+    "name": "BH2",
+    "category": "hostel",
+    "latitude": 31.3980502,
+    "longitude": 75.5324363,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/relation/5383978",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "relation/5383974",
+    "name": "BH3",
+    "category": "hostel",
+    "latitude": 31.3983797,
+    "longitude": 75.5335342,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/relation/5383974",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "relation/5383990",
+    "name": "BH4",
+    "category": "hostel",
+    "latitude": 31.39898,
+    "longitude": 75.5330333,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/relation/5383990",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "relation/5383985",
+    "name": "BH6",
+    "category": "hostel",
+    "latitude": 31.3987642,
+    "longitude": 75.5360797,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/relation/5383985",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "relation/5383988",
+    "name": "BH7",
+    "category": "hostel",
+    "latitude": 31.3992694,
+    "longitude": 75.5368417,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/relation/5383988",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "way/361668590",
+    "name": "Central Seminar Hall",
+    "category": "campus_building",
+    "latitude": 31.396196,
+    "longitude": 75.5343265,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/way/361668590",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "way/361668576",
+    "name": "MBH E",
+    "category": "hostel",
+    "latitude": 31.4001966,
+    "longitude": 75.5353277,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/way/361668576",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "way/1555178465",
+    "name": "Science Block",
+    "category": "campus_building",
+    "latitude": 31.3972506,
+    "longitude": 75.5345937,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/way/1555178465",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  },
+  {
+    "id": "way/361668615",
+    "name": "Snakkers",
+    "category": "campus_building",
+    "latitude": 31.3966832,
+    "longitude": 75.5340942,
+    "coordinateType": "footprint_centroid_not_entrance",
+    "status": "osm_geometry_only",
+    "source": "https://www.openstreetmap.org/way/361668615",
+    "notes": "Verify identity, entrance and access; not valid as a routing endpoint."
+  }
+]

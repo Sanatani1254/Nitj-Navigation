@@ -15,6 +15,8 @@ export type Edge = {
   kind: string;
   accessible: boolean;
   closed?: boolean;
+  productionEnabled?: boolean;
+  direction?: "both" | "forward" | "reverse";
 };
 export type Graph = { nodes: Record<string, Point>; edges: Edge[] };
 export function checkpoint(graph: Graph, input: string) {
@@ -40,9 +42,18 @@ export function shortest(
     if (best === end) break;
     queue.delete(best);
     for (const e of graph.edges) {
-      if (e.closed || (accessible && (!e.accessible || e.kind === "stairs")))
+      if (
+        e.productionEnabled === false ||
+        e.closed ||
+        (accessible && (!e.accessible || e.kind === "stairs"))
+      )
         continue;
-      const next = e.from === best ? e.to : e.to === best ? e.from : "";
+      const next =
+        e.from === best && e.direction !== "reverse"
+          ? e.to
+          : e.to === best && e.direction !== "forward"
+            ? e.from
+            : "";
       if (queue.has(next) && cost(best) + e.meters < cost(next)) {
         distance.set(next, cost(best) + e.meters);
         prev.set(next, [best, e]);

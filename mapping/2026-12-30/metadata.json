@@ -1,0 +1,35 @@
+{
+  "asOf": "2026-12-30",
+  "mapCenter": {
+    "latitude": 31.39578,
+    "longitude": 75.53529
+  },
+  "campusBoundaryId": "way/122592617",
+  "boundsWGS84": [
+    75.529643,
+    31.3907141,
+    75.540929,
+    31.4008421
+  ],
+  "geometryOrder": "longitude,latitude",
+  "featureCounts": {
+    "campus_boundary": 1,
+    "building": 113,
+    "candidate_walkway": 57
+  },
+  "namedLocations": 11,
+  "inventoryLocations": 66,
+  "candidateGraphNodes": 339,
+  "candidateGraphEdges": 371,
+  "candidateGraphConnectedComponents": [
+    339
+  ],
+  "candidateGraphLengthMeters": 8796.9,
+  "sourceApi": "https://api.openstreetmap.org/api/0.6/map.json",
+  "boundaryApi": "https://api.openstreetmap.org/api/0.6/way/122592617/full.json",
+  "license": "ODbL-1.0",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "warning": "Map features extracted from OSM. No field verification, room coordinates, indoor maps, entrance coordinates or verified pedestrian paths.",
+  "publishedFacultyOfficeRecords": 9,
+  "facultyPeople": 8
+}

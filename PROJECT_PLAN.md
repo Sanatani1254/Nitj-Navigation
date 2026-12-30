@@ -12,3 +12,10 @@
 - Add a Firestore adapter and Auth dashboard, validate referential integrity, preview changes and publish immutable releases. Test rules in the emulator with anonymous, student and admin identities. Measure read quotas before rollout.
 - Test accessibility with wheelchair users, add localized voice prompts and scoped offline caching. Test install and updates on Android and iOS. Collect opt-in issue reports without location histories.
 - Evaluate beacons, AR and other campuses only after measuring pilot completion and wrong-turn rates.
+
+## 2026-12-30 · NITJ import and survey pilot
+1. Preserve the source pack unchanged, including attribution and independent inventory. Validate IDs, coordinates, null fields, counts and every consecutive edge against geometry.
+2. Load the real directory and Leaflet layers by default. Isolate all synthetic data and navigation behind an explicit demo link.
+3. Adapt the candidate graph to Dijkstra with a hard production gate. Keep display pins distinct from checkpoints. Support local review of edge eligibility and traced entrance connections without publishing routes.
+4. Provide a local development survey desk with versioned, exportable device storage for footprint identity, approved media, entrance codes and path reviews. Keep shared writes disabled.
+5. Verify source fidelity, routing denial, search, mobile layouts, QR and GPS behavior, and retain the two-floor demo regression suite. Document field work and release requirements.

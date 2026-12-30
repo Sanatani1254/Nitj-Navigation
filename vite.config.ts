@@ -6,7 +6,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: { leaflet: ["leaflet"], markup: ["react-dom/server"] },
+        manualChunks: {
+          geography: ["./mapping/2026-12-30/campus_osm.geojson?raw"],
+          leaflet: ["leaflet"],
+          markup: ["react-dom/server"],
+        },
       },
     },
   },

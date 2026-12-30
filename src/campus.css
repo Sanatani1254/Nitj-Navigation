@@ -1,0 +1,194 @@
+.real-map .leaflet-container {
+  background-color: #f0f4f7;
+  background-image: radial-gradient(#cdd9e5 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.real-map .footprint:hover {
+  fill: #87bdf4;
+  stroke: #2561bf;
+  stroke-width: 2px;
+}
+.real-map .leaflet-control-layers {
+  border: none;
+  box-shadow: var(--shadow);
+  border-radius: 12px;
+  margin: 20px 24px;
+}
+.real-map .leaflet-control-attribution {
+  font-size: 11px;
+  background: #fff;
+}
+.real-map .leaflet-control-layers label {
+  margin: 9px 0;
+  display: flex;
+}
+.real-map .leaflet-control-layers input {
+  margin-right: 8px;
+}
+.real-map .controls {
+  bottom: 42px;
+}
+.legend {
+  position: absolute;
+  bottom: 18px;
+  left: 22px;
+  z-index: 405;
+  font-size: 12px;
+  font-weight: 570;
+  background: #fff;
+  color: #81501f;
+  border-radius: 20px;
+  padding: 8px 15px;
+  box-shadow: var(--shadow);
+}
+.centroid {
+  background: #175bea;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px #26364555;
+}
+.centroid span {
+  position: absolute;
+  white-space: nowrap;
+  bottom: 13px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  background: white;
+  box-shadow: 0 1px 4px #26364535;
+  color: #15438e;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-weight: 670;
+}
+.centroid.hostel {
+  background: #7752bc;
+}
+.hostel span {
+  color: #6641a0;
+}
+.centroid.verified {
+  background: #218461;
+}
+.verified span {
+  color: #136149;
+}
+.glyph {
+  background: #eaf3ff;
+  color: #175bea;
+  display: grid;
+  place-items: center;
+  min-width: 41px;
+  height: 41px;
+  border-radius: 12px;
+}
+.glyph.Faculty {
+  background: #f1ecff;
+  color: #7357ba;
+}
+.glyph.Inventory {
+  background: #fff4df;
+  color: #975824;
+}
+.campus .row > span:nth-child(2) {
+  flex: 1;
+}
+.campus .unavailable {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff4df;
+  border-radius: 10px;
+  padding: 12px;
+  color: #8a5018;
+  font-weight: 650;
+}
+.campus .filters button {
+  padding: 0 6px;
+}
+.campus fieldset,
+.campus details {
+  margin: 16px 0;
+  padding: 10px;
+  border: 1px solid #dee5ee;
+  border-radius: 12px;
+}
+.campus legend,
+.campus summary {
+  font-weight: 640;
+}
+.campus summary {
+  cursor: pointer;
+}
+.campus label {
+  margin-top: 10px;
+}
+.campus label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.campus input[type="file"] {
+  font-size: 13px;
+}
+.campus input::file-selector-button {
+  color: var(--blue);
+  font-weight: 660;
+  cursor: pointer;
+}
+.campus aside {
+  padding-bottom: 20px;
+}
+@media (max-width: 950px) and (min-width: 761px) {
+  .campus nav {
+    gap: 0;
+  }
+  .campus nav button {
+    padding: 0 7px;
+  }
+  .campus header {
+    padding: 0 10px;
+  }
+  .campus .brand {
+    font-size: 17px;
+  }
+}
+@media (max-width: 760px) {
+  .campus aside {
+    margin: 0;
+    border-radius: 0;
+    box-shadow: 0 -2px 10px #11273716;
+  }
+  .real-map .leaflet-control-layers {
+    margin: 9px;
+  }
+  .real-map .controls {
+    bottom: 24px;
+  }
+  .real-map .controls button {
+    width: 36px;
+    height: 36px;
+  }
+  .real-map .leaflet-control-attribution {
+    font-size: 10px;
+  }
+  .legend {
+    font-size: 10px;
+    left: 7px;
+    top: 8px;
+    bottom: auto;
+    padding: 6px 9px;
+  }
+  .campus h1 {
+    font-size: 19px;
+  }
+  .campus .filters button {
+    font-size: 12px;
+  }
+  .campus .centroid span {
+    font-size: 10px;
+  }
+  .campus .link {
+    font-size: 12px;
+  }
+}

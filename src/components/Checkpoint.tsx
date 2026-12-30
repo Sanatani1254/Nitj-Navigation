@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { QRCodeSVG } from "qrcode.react";
 import { campus, nodes, floorName } from "../data";
 import { checkpoint } from "../engine/router";
-import { Camera } from "lucide-react";
+import { Scanner } from "./Camera";
 export function Checkpoint({
   initial,
   confirm,
@@ -12,9 +12,8 @@ export function Checkpoint({
 }) {
   const [input, edit] = useState(initial),
     [error, warn] = useState(""),
-    [camera, start] = useState(false),
     [show, list] = useState(false);
-  const video = useRef<HTMLVideoElement>(null);
+
   function accept(raw: string) {
     let code = raw;
     try {
@@ -24,49 +23,12 @@ export function Checkpoint({
     if (point) confirm(point.id);
     else warn("Unknown checkpoint. Check the code and try again.");
   }
-  useEffect(() => {
-    if (!camera) return;
-    let cancelled = false,
-      stop: (() => void) | undefined;
-    async function scan() {
-      const { BrowserQRCodeReader } = await import("@zxing/browser");
-      if (cancelled) return;
-      const controls = await new BrowserQRCodeReader().decodeFromVideoDevice(
-        undefined,
-        video.current!,
-        (result) => {
-          if (!cancelled && result) {
-            start(false);
-            accept(result.getText());
-          }
-        },
-      );
-      stop = () => controls.stop();
-      if (cancelled) stop();
-    }
-    scan().catch(() => {
-      if (!cancelled) {
-        warn(
-          "Camera unavailable. Allow camera access on HTTPS or enter a code.",
-        );
-        start(false);
-      }
-    });
-    return () => {
-      cancelled = true;
-      stop?.();
-    };
-  }, [camera]);
   const point = checkpoint(campus, input);
   return (
     <>
       <h2>Confirm location</h2>
       <p>Scan a checkpoint QR or enter its code.</p>
-      {camera && <video playsInline muted ref={video} />}
-      <button className="primary" onClick={() => start(!camera)}>
-        <Camera />
-        {camera ? "Stop camera" : "Scan with camera"}
-      </button>
+      <Scanner accept={accept} warn={warn} />
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -116,7 +78,7 @@ export function Checkpoint({
             <div className="grid justify-items-center gap-2 p-4">
               <QRCodeSVG
                 size={156}
-                value={location.origin + "/?code=" + point.code}
+                value={location.origin + "/?demo=1&code=" + point.code}
               />
               <strong>{point.code}</strong>
             </div>

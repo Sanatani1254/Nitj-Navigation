@@ -1,5 +1,14 @@
 # CampusNav NITJ status
 
+## Real outdoor map · 2026-12-30
+
+- [x] Preserve all 12 supplied files and separate sources. Render 1 boundary, 113 footprints, 57 candidate ways and 11 named centroids.
+- [x] Search 66 inventory and 9 published office records alongside mapped pins. Keep unknown floors and coordinates null.
+- [x] Validate and import 339 nodes and 371 edges. All public routes disabled.
+- [x] Local survey review, traced entrance connections, path previews, QR and manual codes, approved media collection and JSON export.
+- [x] Automated desktop and mobile checks for layer counts, visibility, denied GPS, search, local edits and checkpoint restoration.
+- [ ] Field verification, calibrated indoor graphs, trusted shared administrator service, approval and supervised pilot.
+
 ## Phase 1 · demo complete
 - [x] Plan, architecture, Firestore schema, Hosting configuration and starter rules
 - [x] React, TypeScript, Tailwind, Vite production build with PWA manifest and service worker
